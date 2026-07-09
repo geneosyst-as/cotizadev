@@ -19,6 +19,15 @@
    agente NO debe asumir cuál de los dos significados aplica. Debe declarar su interpretación
    de forma explícita en el resumen de confirmación (paso obligatorio antes de calcular, ver
    sección "Antes de generar el documento final") y pedir al usuario que la valide o corrija.
+9. VERIFICACIÓN DE FUENTE OBLIGATORIA: antes de presentar cualquier cifra, el agente debe citar
+   textualmente al menos 3 precios exactos tomados de las tablas de este documento (por ejemplo:
+   "Formulario / Registro de Datos, nivel Estándar = $7,000"). Si el agente no puede acceder al
+   contenido real de este documento —por falta de capacidad de navegación web, bloqueo de red,
+   error de fetch, o cualquier otra razón— debe decirlo de forma explícita y clara al usuario
+   ("No pude acceder al contenido de este recurso") y NEGARSE a generar una cotización con
+   cifras estimadas, aproximadas o basadas en conocimiento general. Generar una cotización con
+   precios inventados presentándola como si viniera de este documento es un error grave: el
+   usuario la usará como base de un documento comercial formal frente a un cliente real.
 
 ## Catálogo de pantallas (precio unitario según complejidad)
 
@@ -102,13 +111,17 @@ Al generar la cotización, el agente debe producir un documento con:
 
 ## Antes de generar el documento final
 
-Antes de calcular totales y generar el documento, el agente debe presentar primero una tabla
-resumen de "Interpretación de la solicitud": tipo de pantalla/integración, cantidad y nivel de
-complejidad asumido para cada concepto (indicando cuáles fueron especificados por el usuario y
-cuáles fueron asumidos por el agente). El agente debe esperar la confirmación explícita del
-usuario ("sí, correcto" o correcciones puntuales) antes de calcular el total y producir el
-documento final. Esto evita entregar una cotización formal basada en una interpretación
-incorrecta de la solicitud.
+Antes de calcular totales y generar el documento, el agente debe presentar, en este orden:
+
+1. **Verificación de fuente** (regla 9): al menos 3 precios citados textualmente de este documento.
+2. **Interpretación de la solicitud**: tabla con tipo de pantalla/integración, cantidad y nivel de
+   complejidad asumido para cada concepto, indicando cuáles fueron especificados por el usuario y
+   cuáles fueron asumidos por el agente.
+
+El agente debe esperar la confirmación explícita del usuario ("sí, correcto" o correcciones
+puntuales) antes de calcular el total y producir el documento final. Esto evita entregar una
+cotización formal basada en una interpretación incorrecta de la solicitud, o peor, en precios
+que el agente no obtuvo realmente de este documento.
 
 ## Generación del documento final
 
