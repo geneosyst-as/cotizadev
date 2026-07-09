@@ -1,0 +1,44 @@
+{
+  "moneda": "MXN",
+  "iva": 0.16,
+  "vigencia_dias": 30,
+  "ubicacion": "León, Gto. México",
+  "pantallas": [
+    { "id": "simple", "nombre": "Pantalla Básica / Estática", "descripcion": "Vistas informativas sin lógica compleja. Ej. Login, contacto, términos y condiciones, acerca de.", "precios": { "basico": 3000, "estandar": 4500, "avanzado": 6500 } },
+    { "id": "form", "nombre": "Formulario / Registro de Datos", "descripcion": "Captura e ingreso de información con validación, pantallas de perfil, carga de archivos.", "precios": { "basico": 5000, "estandar": 7000, "avanzado": 10000 } },
+    { "id": "list", "nombre": "Listado / Búsqueda con Filtros", "descripcion": "Grids interactivos de registros, catálogos con buscadores avanzados, paginación dinámica.", "precios": { "basico": 6500, "estandar": 9500, "avanzado": 14000 } },
+    { "id": "dashboard", "nombre": "Tablero / Dashboard Analítico", "descripcion": "Paneles ejecutivos y de gestión con gráficas dinámicas (KPIs, métricas, reportes de negocio).", "precios": { "basico": 10000, "estandar": 14000, "avanzado": 20000 } },
+    { "id": "interactive", "nombre": "Pantalla Interactiva Compleja", "descripcion": "Vistas de alta interacción: mapas en vivo, tableros drag & drop (tipo Trello), chat interactivo.", "precios": { "basico": 12000, "estandar": 18000, "avanzado": 26000 } }
+  ],
+  "integraciones": [
+    { "id": "oauth", "nombre": "Autenticación Social / OAuth", "descripcion": "Inicio de sesión seguro con cuentas de Google, Apple, Facebook o Microsoft.", "precios": { "basico": 4000, "estandar": 6000, "avanzado": 9000 } },
+    { "id": "payments", "nombre": "Pasarela de Pagos (Stripe / PayPal)", "descripcion": "Procesamiento de pagos online, cobros únicos, suscripciones y facturación digital.", "precios": { "basico": 10000, "estandar": 18000, "avanzado": 30000 } },
+    { "id": "maps", "nombre": "Mapas & Geolocalización", "descripcion": "Visualización de mapas interactivos, geocercas, autocompletado y rutas de transporte.", "precios": { "basico": 8000, "estandar": 12000, "avanzado": 20000 } },
+    { "id": "crm_erp", "nombre": "Integración CRM / ERP Comercial", "descripcion": "Conexión y sincronización de datos con HubSpot, Salesforce, SAP u otros sistemas heredados.", "precios": { "basico": 15000, "estandar": 25000, "avanzado": 40000 } },
+    { "id": "notifications", "nombre": "Notificaciones Push / Twilio SMS", "descripcion": "Canales automáticos de comunicación directa para alertas del sistema al celular.", "precios": { "basico": 6000, "estandar": 9000, "avanzado": 15000 } },
+    { "id": "cloud_storage", "nombre": "Almacenamiento Seguro (S3/Cloud)", "descripcion": "Repositorio seguro para archivos pesados o documentos con entrega rápida (CDN).", "precios": { "basico": 5000, "estandar": 8000, "avanzado": 12000 } },
+    { "id": "ai_assistant", "nombre": "IA Conversacional (OpenAI/Anthropic)", "descripcion": "Integración de modelos GPT para responder preguntas, resumir documentos o asistentes virtuales.", "precios": { "basico": 12000, "estandar": 20000, "avanzado": 35000 } }
+  ],
+  "plataformas": [
+    { "id": "web", "nombre": "Web Responsiva", "descripcion": "Optimizado para navegadores de escritorio y dispositivos móviles.", "precio": 0 },
+    { "id": "hybrid", "nombre": "Web + App Móvil Híbrida", "descripcion": "Incluye sitio web y aplicación móvil en Flutter / React Native.", "precio": 80000 },
+    { "id": "native", "nombre": "Web + App Móvil Nativa", "descripcion": "Código dedicado nativo para rendimiento máximo en iOS y Android.", "precio": 150000 }
+  ],
+  "niveles_diseno": [
+    { "id": "standard", "nombre": "Plantilla Adaptada", "descripcion": "Diseño limpio basado en marcos UI establecidos con personalización de marca.", "precio": 0 },
+    { "id": "premium", "nombre": "Diseño a Medida", "descripcion": "Mockups UX/UI exclusivos hechos en Figma listos para validación del cliente.", "precio": 25000 },
+    { "id": "luxury", "nombre": "Experiencia Exclusiva", "descripcion": "Animaciones de alta gama, micro-interacciones avanzadas y kit de diseño corporativo.", "precio": 50000 }
+  ],
+  "urgencia": [
+    { "id": 0, "nombre": "Estándar", "plazo": "3-4 meses", "recargo": 0.0 },
+    { "id": 1, "nombre": "Express", "plazo": "2 meses", "recargo": 0.25 },
+    { "id": 2, "nombre": "Urgente", "plazo": "1 mes", "recargo": 0.50 }
+  ],
+  "perfiles_proyecto": [
+    { "rango_min": 0, "rango_max": 0, "tag": "Sin Configuración", "equipo": "Por determinar" },
+    { "rango_min": 1, "rango_max": 149999, "tag": "MVP / Prototipo Comercial", "equipo": "2-3 especialistas (1 Fullstack, 1 UX/UI p/t, 1 QA/PM)" },
+    { "rango_min": 150000, "rango_max": 249999, "tag": "Software Empresarial Estándar", "equipo": "3-4 especialistas (1 Front, 1 Back, 1 UX/UI, 1 PM/QA)" },
+    { "rango_min": 250000, "rango_max": 399999, "tag": "Plataforma SaaS / Corporativa", "equipo": "4-5 especialistas" },
+    { "rango_min": 400000, "rango_max": null, "tag": "Solución Enterprise Compleja", "equipo": "5-7 especialistas" }
+  ]
+}
