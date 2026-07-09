@@ -4,7 +4,7 @@
   "vigencia_dias": 30,
   "ubicacion": "León, Gto. México",
   "pantallas": [
-    { "id": "simple", "nombre": "Pantalla Básica / Estática", "descripcion": "Vistas informativas sin lógica compleja. Ej. Login, contacto, términos y condiciones, acerca de.", "precios": { "basico": 3000, "estandar": 4500, "avanzado": 6500 } },
+    { "id": "simple", "nombre": "Pantalla Informativa / Estática", "descripcion": "Vistas informativas sin lógica compleja. Ej. Login, contacto, términos y condiciones, acerca de.", "precios": { "basico": 3000, "estandar": 4500, "avanzado": 6500 } },
     { "id": "form", "nombre": "Formulario / Registro de Datos", "descripcion": "Captura e ingreso de información con validación, pantallas de perfil, carga de archivos.", "precios": { "basico": 5000, "estandar": 7000, "avanzado": 10000 } },
     { "id": "list", "nombre": "Listado / Búsqueda con Filtros", "descripcion": "Grids interactivos de registros, catálogos con buscadores avanzados, paginación dinámica.", "precios": { "basico": 6500, "estandar": 9500, "avanzado": 14000 } },
     { "id": "dashboard", "nombre": "Tablero / Dashboard Analítico", "descripcion": "Paneles ejecutivos y de gestión con gráficas dinámicas (KPIs, métricas, reportes de negocio).", "precios": { "basico": 10000, "estandar": 14000, "avanzado": 20000 } },
